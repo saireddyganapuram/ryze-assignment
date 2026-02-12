@@ -28,15 +28,17 @@ export default function LivePreview({ code }) {
                 filename: 'generated.jsx'
             }).code;
 
+            console.log('Transformed code:', transformed);
+
             // Create a function that returns the component
-            // We need to make all components available in the scope
+            // The transformed code is already valid JavaScript from Babel
             const componentCode = `
         return function GeneratedUI() {
-          return (
-            ${transformed}
-          );
+          return ${transformed.trim().replace(/;$/, '')};
         }
       `;
+
+            console.log('Component code:', componentCode);
 
             // Create the component function with React and all components in scope
             const createComponent = new Function(
