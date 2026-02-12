@@ -1,0 +1,33 @@
+.ui-navbar {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  padding: 16px 24px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.ui-navbar-title {
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.ui-navbar-links {
+  display: flex;
+  gap: 24px;
+}
+
+.ui-navbar-link {
+  color: white;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 500;
+  transition: opacity 0.2s ease;
+  padding: 6px 12px;
+  border-radius: 4px;
+}
+
+.ui-navbar-link:hover {
+  background: rgba(255, 255, 255, 0.2);
+}

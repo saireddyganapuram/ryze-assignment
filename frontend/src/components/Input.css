@@ -1,0 +1,23 @@
+.ui-input-wrapper {
+  margin: 8px 0;
+}
+
+.ui-input {
+  width: 100%;
+  padding: 10px 14px;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  font-size: 14px;
+  transition: all 0.2s ease;
+  box-sizing: border-box;
+}
+
+.ui-input:focus {
+  outline: none;
+  border-color: #667eea;
+  box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+}
+
+.ui-input::placeholder {
+  color: #9ca3af;
+}
